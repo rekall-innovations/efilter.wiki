@@ -1,0 +1,7 @@
+EFilter is an advanced query system for Rekall plugins. It is an SQL like query language which allows combining the output from many plugins, customizing the information retrieved and filtering results.
+
+The full documentation for EFilter is maintained as part of the Rekall documentation project:
+
+http://docs.rekall-forensic.com/en/latest/efilter.html
+
+This wiki is for storing and organizing useful EFilter queries. Generally useful queries should eventually end up as Forensic Artifacts (https://github.com/ForensicArtifacts/artifacts).
